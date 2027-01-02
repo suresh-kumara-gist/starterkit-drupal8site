@@ -20,4 +20,4 @@ settings:
   label_display: '0'
   provider: node
   block_count: 10
-visibility: {  }
+visibility: {}
